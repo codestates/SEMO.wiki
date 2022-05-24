@@ -1,1 +1,12 @@
-dfg
+* HOME
+    * [홈](https://github.com/codestates/Semo/wiki)
+* 팀
+    * [Worklog](https://github.com/codestates/Semo/wiki/Team#worklog)
+    * [Team Rule](https://github.com/codestates/Semo/wiki/Team-Rule)
+* 기획
+    * [Requirements](https://github.com/codestates/Semo/wiki/Requirements)
+    * [DB schema](https://github.com/codestates/Semo/wiki/DB-schema)
+    * [Wireframe](https://github.com/codestates/Semo/wiki/Wireframe)
+    * [API](https://github.com/codestates/Semo/wiki/API-Documents)
+    * [Final App view](https://github.com/codestates/Semo/wiki/FinalAppview)
+    * [System Architecture](https://github.com/codestates/Semo/wiki/System-Architecture)
