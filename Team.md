@@ -1,7 +1,7 @@
-권민수 (Front-end)
+권민수 (Full-Stack)
 
-권익찬 (Front-end)
+권익찬 (Full-Stack)
 
-김범주 (Back-end)
+김범주 (Full-Stack)
 
-제경모 (Back-end)
+제경모 (Full-Stack)
