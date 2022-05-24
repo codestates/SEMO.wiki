@@ -1,4 +1,4 @@
-#Bare-minimum
+# Bare-minimum
 
 - 사용자 회원가입 (C)
 - 사용자 프로필 조회 (R)
