@@ -4,11 +4,11 @@ IE / Edge | Chrome | Safari | Samsung
 -- | -- | -- | --
 Edge | last version | last version | last version
 
-<br style="box-sizing: border-box; color: rgb(201, 209, 217); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📰 DEVzine:port
-IT 트렌드를 찾는 당신을 위한 매거진, DEVzine
+<br style="box-sizing: border-box; color: rgb(201, 209, 217); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📰 Semo
+세상의 모든 문제, Semo
 DEVzine, latest IT trends & news for you
 
-[🏠 DEVzine Homepage](https://www.devzine-port.com/)
+[🏠 Semo Homepage](https://www.semo.com/)
 
 ✨ Feature
 언제나 궁금한 문제를 찾아볼수 있습니다.
