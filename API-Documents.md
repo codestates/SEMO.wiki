@@ -1,0 +1,1 @@
+https://app.swaggerhub.com/apis/Fineacademy/SEMO/1.0.0
