@@ -24,6 +24,9 @@ please see the [contributing guidelines](https://github.com/codestates/devzine/w
 👤 Contributors
 
 -[권민수](https://github.com/kwonms01)	
+
 -[권익찬](https://github.com/ikchan0625)	
+
 -[김범주](https://github.com/bbammju)	
+
 -[제경모](https://github.com/304)
