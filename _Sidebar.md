@@ -9,6 +9,6 @@
     * [DB schema](https://github.com/codestates/Semo/wiki/DB-schema)
     * [Wireframe](https://github.com/codestates/Semo/wiki/Wireframe)
     * [API](https://github.com/codestates/Semo/wiki/API-Documents)
-    * [Final App view](https://github.com/codestates/Semo/wiki/FinalAppview)
+    * [Prototype](https://github.com/codestates/Semo/wiki/Prototype)
     * [System Architecture](https://github.com/codestates/Semo/wiki/System-Architecture)
     
