@@ -1,6 +1,7 @@
 * HOME
     * [홈](https://github.com/codestates/Semo/wiki)
 * 팀
+    * [FineCode](https://github.com/codestates/Semo/wiki/FineCode)
     * [Worklog](https://github.com/codestates/Semo/wiki/Team#worklog)
     * [Team Rule](https://github.com/codestates/Semo/wiki/Team-Rule)
     * [Dev-log](https://github.com/codestates/SEMO/projects/1?add_cards_query=is%3Aopen)
