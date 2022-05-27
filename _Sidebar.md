@@ -3,6 +3,7 @@
 * 팀
     * [Worklog](https://github.com/codestates/Semo/wiki/Team#worklog)
     * [Team Rule](https://github.com/codestates/Semo/wiki/Team-Rule)
+    * [Dev-log](https://github.com/codestates/Semo/wiki/Dev-log)
 * 기획
     * [Idea diagram](https://github.com/codestates/Semo/wiki/Idea)
     * [Requirements](https://github.com/codestates/Semo/wiki/Requirements)
