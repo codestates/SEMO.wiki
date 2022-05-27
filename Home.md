@@ -1,8 +1,6 @@
 
 
-IE / Edge | Chrome | Safari | Samsung
--- | -- | -- | --
-Edge | last version | last version | last version
+
 
 📰 Semo
 세상의 모든 문제, Semo
