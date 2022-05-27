@@ -1,4 +1,8 @@
+# 프로젝트 소개
+===============================
+![linkedin_banner_image_1](https://user-images.githubusercontent.com/46419025/170649942-6ca5f54e-a87c-4cb4-90ec-cec28c242fe2.png)
 
+===============================
 📰 Semo
 
 세상의 모든 문제, Semo
