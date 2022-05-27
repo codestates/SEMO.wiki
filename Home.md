@@ -1,9 +1,8 @@
 
-
-
-
 📰 Semo
+
 세상의 모든 문제, Semo
+
 Semo, World of Education trends & news for you
 
 [🏠 Semo Homepage](https://www.semo.com/)
