@@ -24,32 +24,32 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 
 **🌱  Team Member**
 🐣 권민수
-Role: Team Leader
-Position: Full-Stack
-Github: [kwonms01](https://github.com/kwonms01)
-Email: [kwonys02@naver.com](mailto:kwonys02@naver.com)
-About: 선택에 대한 책임을 지는 함께 하고픈 유쾌한 개발자.  
+* Role: Team Leader
+* Position: Full-Stack
+* Github: [kwonms01](https://github.com/kwonms01)
+* Email: [kwonys02@naver.com](mailto:kwonys02@naver.com)
+* About: 선택에 대한 책임을 지는 함께 하고픈 유쾌한 개발자.  
 
 
 🐣 권익찬
-Role: Team Member
-Position: Front-End
-Github: [ikchan0625](https://github.com/ikchan0625)
-Email: [ikchan0625@daum.net](mailto:ikchan0625@daum.net)
-About: 
+* Role: Team Member
+* Position: Front-End
+* Github: [ikchan0625](https://github.com/ikchan0625)
+* Email: [ikchan0625@daum.net](mailto:ikchan0625@daum.net)
+* About: 
 
 🐣 김범주
-Role: Team Member
-Position: Back-End
-Github: [bbammju](https://github.com/bbammju)
-Email: [stwin@naver.com](mailto:stwin@naver.com)
-About: 
+* Role: Team Member
+* Position: Back-End
+* Github: [bbammju](https://github.com/bbammju)
+* Email: [stwin@naver.com](mailto:stwin@naver.com)
+* About: 
 
 🐣 제경모
-Role: Team Member
-Position: Front-End
-Github: [304HO](https://github.com/304HO)
-Email: [lonnie4165@gmail.com](mailto:lonnie4165@gmail.com)
-About: 
+* Role: Team Member
+* Position: Front-End
+* Github: [304HO](https://github.com/304HO)
+* Email: [lonnie4165@gmail.com](mailto:lonnie4165@gmail.com)
+* About: 
 
 
