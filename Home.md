@@ -1,33 +1,26 @@
 # 프로젝트 소개
 ===============================
 ![linkedin_banner_image_1](https://user-images.githubusercontent.com/46419025/170649942-6ca5f54e-a87c-4cb4-90ec-cec28c242fe2.png)
-
+세상의 모~든 문제 세모!
 ===============================
-📰 Semo
 
-세상의 모든 문제, Semo
+📰 About
+========================
+쉽고 빠르게 내가 원하는 풀이와 답을 찾아주는 학습 플랫폼 **_세모_**
+
+과제를 하다가 막혔을때 어디에 물어보고싶은데 그럴수 없어서 막막했던 경험 있으신가요? 
+세모에서는 여러분이 누군가의 선생님 혹은 학생이되어 함께 빠르게 해결할수 있습니다!
+
+세모에서는...
+
+-내가 모르는 문제를 검색하여 답을 얻을수 있고 없다면 직접 질문할 수 있어요.
+-학교,학년,과목별로 필요한 문제들을 카테고리별로 확인할 수 있어요
+-원하는 지역에서 스터디를 만들고 참여하기 버튼을 통해 참여를 확인할 수 있어요.
+-원하는 지역에서 과외 등록을 하고 문의하기 버튼을 통해 학생과 연결할 수 있어요.
+-답변을 성실히 해준 사용자에게는 리워드(우수활동 뱃지등)이 제공됩니다.
+문제 앞에 고민하느라 지친 당신을 도와줄 학습 파트너 세모 입니다 :)
 
 Semo, World of Education trends & news for you
 
 [🏠 Semo Homepage](https://www.semo.com/)
 
-✨ Feature
-언제나 궁금한 문제를 찾아볼수 있습니다.
-
-답변을 통해 다른 친구들을 도와줄수 있습니다.
-
-내 답변 질문들을 사람들과 공유할수 있습니다.
-
-
-😇 Contributing
-please see the [contributing guidelines](https://github.com/codestates/devzine/wiki/Contributing-guidelines)
-
-👤 Contributors
-
--[권민수](https://github.com/kwonms01)	
-
--[권익찬](https://github.com/ikchan0625)	
-
--[김범주](https://github.com/bbammju)	
-
--[제경모](https://github.com/304)
