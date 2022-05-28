@@ -4,7 +4,7 @@
     * [FineCode](https://github.com/codestates/Semo/wiki/FineCode)
     * [Worklog](https://github.com/codestates/Semo/wiki/Team#worklog)
     * [Team Rule](https://github.com/codestates/Semo/wiki/Team-Rule)
-    * [Dev-log](https://github.com/codestates/SEMO/projects/1?add_cards_query=is%3Aopen)
+    * [Dev-log](https://github.com/codestates/SEMO/projects/4)
 * 기획
     * [Idea diagram](https://github.com/codestates/Semo/wiki/Idea)
     * [Requirements](https://github.com/codestates/Semo/wiki/Requirements)
