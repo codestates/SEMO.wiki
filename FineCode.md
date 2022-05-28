@@ -23,6 +23,8 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 
 
 **🌱  Team Member**
+
+
 🐣 권민수
 * Role: Team Leader
 * Position: Full-Stack
