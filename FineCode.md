@@ -26,7 +26,7 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 🐣 권민수
 * Role: Team Leader
 * Position: Full-Stack
-* Github: [kwonms01](https://github.com/kwonms01)
+* Github: [FineArtGo](https://github.com/FineArtGo)
 * Email: [kwonys02@naver.com](mailto:kwonys02@naver.com)
 * About: 선택에 대한 책임을 지는 함께 하고픈 유쾌한 개발자.  
 
