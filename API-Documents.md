@@ -1,1 +1,1 @@
-https://app.swaggerhub.com/apis/Fineacademy/SEMO/1.0.0
+https://app.gitbook.com/s/kIvcA2x4MEbm7uTl0ydK/
