@@ -1,0 +1,2 @@
+![스크린샷 2022-05-31 13 53 13](https://user-images.githubusercontent.com/46419025/171095512-3062aea4-21cf-4175-8ddc-d739c6cf5000.png)
+https://www.figma.com/file/88jNhnNcal8eYj3vHkPJ3C/SEMO?node-id=0%3A1
