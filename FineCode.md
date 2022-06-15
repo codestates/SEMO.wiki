@@ -52,6 +52,6 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 * Position: Front-End
 * Github: [304HO](https://github.com/304HO)
 * Email: [lonnie4165@gmail.com](mailto:lonnie4165@gmail.com)
-* About: 
+* About: 긍정적이고 활기참, 좌우명 : 일단 박죠 ? 
 
 
