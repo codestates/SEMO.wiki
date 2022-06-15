@@ -38,7 +38,7 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 * Position: Front-End
 * Github: [ikchan0625](https://github.com/ikchan0625)
 * Email: [ikchan0625@daum.net](mailto:ikchan0625@daum.net)
-* About: 
+* About: 끝까지 책임집니다. 
 
 🐣 김범주
 * Role: Team Member
