@@ -45,7 +45,7 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 * Position: Back-End
 * Github: [bbammju](https://github.com/bbammju)
 * Email: [stwin@naver.com](mailto:stwin@naver.com)
-* About: 
+* About: 맡은 일은 어떻게든 해결합니다. 야매, 편법, 꼼수 사랑
 
 🐣 제경모
 * Role: Team Member
