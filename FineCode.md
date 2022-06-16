@@ -30,8 +30,7 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 * Position: Front-End
 * Github: [FineArtGo](https://github.com/FineArtGo)
 * Email: [kwonys02@naver.com](mailto:kwonys02@naver.com)
-* About: 선택에 대한 책임을 지는 함께 하고픈 유쾌한 개발자.  
-
+* About: 선택에 대한 책임을 지는 함께 하고픈 유쾌한 개발자.
 
 🐣 권익찬
 * Role: Team Member
@@ -52,7 +51,7 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 * Position: Front-End
 * Github: [304HO](https://github.com/304HO)
 * Email: [lonnie4165@gmail.com](mailto:lonnie4165@gmail.com)
-* About: 항상 긍정적이고 성장하는 개발자가 되고싶은 코린이💪
+* About: 항상 긍정적이고 성장하는 개발자가 되고싶은 코린이💪  좌우명 : 일단 한번 해봅시다!👏
 
 
 
