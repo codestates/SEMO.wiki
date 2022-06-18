@@ -2,11 +2,15 @@
 
 
 ![logo](https://user-images.githubusercontent.com/91649767/174422725-0c00bd7d-4259-4c3d-93c8-8b960ebf98be.png)
+ 
+***
 세상의 모~든 문제 세모!
 ===============================
 
 📰 About
 ========================
+***
+
 쉽고 빠르게 내가 원하는 풀이와 답을 찾아주는 학습 플랫폼 **_세모_**
 
 과제를 하다가 막혔을때 어디에 물어보고싶은데 그럴수 없어서 막막했던 경험 있으신가요? 
@@ -29,4 +33,3 @@
 Semo, World of Education trends & news for you
 
 [🏠 Semo Homepage](https://www.semo.com/)
-
