@@ -18,8 +18,8 @@ FineCode는 팀명이자 우리의 목표 그 자체입니다.
 
 
 감사합니다!!
+![스크린샷 2022-06-19 04 08 30](https://user-images.githubusercontent.com/46419025/174452992-19c41002-9a03-48bf-9bc6-89e3e44e1230.png)
 
-![스크린샷 2022-05-28 03 13 37](https://user-images.githubusercontent.com/46419025/170767649-39d43615-2916-4743-83d0-cc8ffe5336a5.png)
 
 
 **🌱  Team Member**
