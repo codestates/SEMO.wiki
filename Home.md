@@ -1,6 +1,7 @@
 # 프로젝트 소개
 
-![linkedin_banner_image_1](https://user-images.githubusercontent.com/46419025/170649942-6ca5f54e-a87c-4cb4-90ec-cec28c242fe2.png)
+
+![logo](https://user-images.githubusercontent.com/91649767/174422725-0c00bd7d-4259-4c3d-93c8-8b960ebf98be.png)
 세상의 모~든 문제 세모!
 ===============================
 
