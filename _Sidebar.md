@@ -6,6 +6,7 @@
     * [Team Rule](https://github.com/codestates/Semo/wiki/Team-Rule)
     * [Dev-log](https://github.com/codestates/SEMO/projects/4)
 * 기획
+    * [SEMO Todo List](https://github.com/codestates/SEMO/issues/10)
     * [Idea diagram](https://github.com/codestates/Semo/wiki/Idea)
     * [Requirements](https://github.com/codestates/Semo/wiki/Requirements)
     * [DB schema](https://github.com/codestates/Semo/wiki/DB-schema)
