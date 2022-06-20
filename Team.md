@@ -30,9 +30,50 @@ Contributions
 </details>
 
 <details>
-<summary>권익찬 (FE)</summary>
+<summary>권익찬 (Baek-End)</summary>
 <div markdown="1">       
-  {권익찬 (FE)}
+<img src="https://img.shields.io/badge/GitHub-ikchan0625-black?style=flat-square&logo=github&logoColor=white"/>
+
+Position
+ - Front-End
+
+Stack 
+ - React, Zustand, Styled-Component, Axios, Figma, react-hooks
+
+Contributions
+  - Common
+		-아이디어 기획 
+ 		- 피그마/프로토타입/와이어프레임 디자인 작성
+
+    - 유저 정보 페이지
+        - 회원가입 기능 구현
+            - 유효성 검사기능 구현
+        - 회원 정보 수정
+            - ID/PW// 닉네임 수정 
+            -  사진 수정 및 유저 사진 불러오기 
+        - 내 질문 
+            - 전체 목록보기
+            - 질문글에 해당하는 답변 연결
+            - 수정
+            - 삭제 
+        - 내 답변  
+            - 전체 목록보기
+            - 답변 쓴 게시글 연결
+            - 수정
+            - 삭제
+    - 질문작성 페이지  
+        - 질문 작성 
+        - 사진 업로드
+        - 질문에 해당하는 답변 CRUD   
+    - 답변 작성 페이지 
+        - 사진 업로드
+        - 답변 CRUD 
+        - 답변달기
+
+    - 대쉬보드
+        - 필터링 기능 구현 
+
+
 </div>
 </details>
 
