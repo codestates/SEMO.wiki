@@ -113,7 +113,7 @@ Position
  - Front-End
 
 Stack 
- - React, Zustand, Styled-Component, Axios, Figma, react-hooks
+ - React, Zustand, Styled-Component, Axios, Figma, react-hooks, s3, ec2
 
 Contributions
   - 아이디어 기획 
