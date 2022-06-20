@@ -10,7 +10,7 @@
 <details>
 <summary>김범주 (Baek-End)</summary>
 <div markdown="1">       
-<img src="https://img.shields.io/badge/GitHub-bbammju-black?style=flat-square&logogithub&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-bbammju-black?style=flat-square&logo=github&logoColor=white"/>
 
 Position
  - Back-End
