@@ -10,9 +10,9 @@ Stack
  - HTML,ReactJS,ReactHooks,Styled-component,Axios
 
 Contributions
- - Common
-
-  - 웹 디자인 및 Figma작업 아이디어 기획
+-Common
+ -아이디어 기획
+ -피그마 프로토타입 와이어프레임 디자인 작성
  - Basic
   - Idea Diagram작성
   - SystemArchitecture작성
