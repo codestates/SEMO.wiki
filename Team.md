@@ -12,7 +12,8 @@
 <div markdown="1">       
 <img src="https://img.shields.io/badge/GitHub-bbammju-black?style=flat-square&logo#181717&logoColor=white"/>
 
-Position : Back-End
+Position
+ - Back-End
 
 Stack 
  - NODE JS, EXPRESS, MYsql, Sequelize, JWT, CORS, Multer, Gitbook, S3, EC2, DB diagram
