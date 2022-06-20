@@ -1,12 +1,16 @@
 <details>
-<div markdown="1"> 
-<summary>권민수 (FE)</summary>
-GitHub : FineArtGo
-Position : Front-End
-Stack : HTML,ReactJS,ReactHooks,Styled-component,Axios
-Contribution:
+<summary>권민수 (Front-End)</summary>
+<div markdown="1">       
+<img src="https://img.shields.io/badge/GitHub-FineArtGo-black?style=flat-square&logo=github&logoColor=white"/>
 
-Common
+Position
+ - Front-End
+
+Stack 
+ - HTML,ReactJS,ReactHooks,Styled-component,Axios
+
+Contributions
+ Common
 
 -아이디어 기획
 -웹 디자인 및 Figma작업
@@ -25,7 +29,6 @@ Front
 
 푸터 구현
 -이미지 삽입 및 깃헙 인포 연결
-
 </div>
 </details>
 
