@@ -116,20 +116,15 @@ Stack
  - React, Zustand, Styled-Component, Axios, Figma, react-hooks
 
 Contributions
-  - Common
-    - 아이디어 기획 
-    - 전체적인 앱 디자인 및 와이어프레임, 프로토타입 Figma작성
-    - 모바일 기준 반응형 웹 CSS작성
-    - ec2, s3 이용한 클라이언트 배포
-
-    - 로그인 모달
-    - 로그인 모달
-    - 로그인 모달
-    - 로그인 모달
-    - 로그인 모달
-    - 로그인 모달
-
-      
-
+  - 아이디어 기획 
+  - 전체적인 앱 디자인 및 와이어프레임, 프로토타입 Figma작성
+  - 모바일 기준 반응형 웹 CSS작성
+  - 로그인, 회원가입, 회원탈퇴 모달창, 드롭다운 메뉴 컴포넌트 작성
+  - 회원가입 기능 구현
+  - 회원가입 유효성 검사기능 구현
+  - jwt 로그인 구현
+  - intersectionobserver를 이용한 무한스크롤 기능구현
+  - 다크모드 기능 구현
+  - ec2, s3 이용한 클라이언트 배포
 </div>
 </details>
