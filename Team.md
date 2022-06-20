@@ -1,6 +1,11 @@
 권민수 (Full-Stack)
 
-권익찬 (Full-Stack)
+<details>
+<summary>권익찬 (FE)</summary>
+<div markdown="1">       
+  {권익찬 (FE)}
+</div>
+</details>
 
 <details>
 <summary>김범주 (Full-Stack)</summary>
