@@ -10,8 +10,8 @@
 <details>
 <summary>김범주 (Baek-End)</summary>
 <div markdown="1">       
-[(https://github.com/bbammju)
-](https://img.shields.io/badge/GitHub-bbammju-black)
+[(https://github.com/bbammju)](https://img.shields.io/badge/GitHub-bbammju-black)
+
 Position : Back-End
 Stack : NODE JS, EXPRESS, MYsql, Sequelize, JWT, CORS, Multer, Gitbook, S3, EC2, DB diagram
 Contributions
