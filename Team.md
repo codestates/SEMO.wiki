@@ -10,25 +10,22 @@ Stack
  - HTML,ReactJS,ReactHooks,Styled-component,Axios
 
 Contributions
- Common
+ - Common
+  - 아이디어 기획
+  - 웹 디자인 및 Figma작업
+ - Basic
+  - Idea Diagram작성
+  - SystemArchitecture작성
+  - Dev-log 틀 작성
+  - 프로젝트 전체적인 흐름 및 위키 관리
+ - Front 
+  - 메인페이지 슬라이드 구현
+   -게시글 이미지 및 기본 프로필 삽입 기능
+   -글줄임 속성 적용
+   -풀이하러가기 데이터 연결
 
--아이디어 기획
--웹 디자인 및 Figma작업
-
-Basic
--Idea Diagram작성
--SystemArchitecture작성
--Dev-log 틀 작성
--프로젝트 전체적인 흐름 및 위키 관리
-
-Front
-메인 페이지 슬라이드 구현
--게시글 이미지 및 기본 프로필 삽입 기능
--글줄임 속성 적용
--풀이하러가기 데이터 연결
-
-푸터 구현
--이미지 삽입 및 깃헙 인포 연결
+ - 푸터구현
+  -팀 프로필 및 깃헙 연결
 </div>
 </details>
 
