@@ -10,7 +10,8 @@
 <details>
 <summary>김범주 (Baek-End)</summary>
 <div markdown="1">       
-[GITHUB](https://github.com/bbammju/SEMO)
+[GITHUB](https://github.com/bbammju)
+
 Position : Back-End
 Stack : NODE JS, EXPRESS, MYsql, Sequelize, JWT, CORS, Multer, Gitbook, S3, EC2, DB diagram
 Contributions
