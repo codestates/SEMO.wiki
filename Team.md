@@ -14,7 +14,8 @@
 
 Position : Back-End
 
-Stack : NODE JS, EXPRESS, MYsql, Sequelize, JWT, CORS, Multer, Gitbook, S3, EC2, DB diagram
+Stack 
+ - NODE JS, EXPRESS, MYsql, Sequelize, JWT, CORS, Multer, Gitbook, S3, EC2, DB diagram
 
 Contributions
  - 서버 사이드 (All)
