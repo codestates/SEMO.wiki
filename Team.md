@@ -11,8 +11,8 @@ Stack
 
 Contributions
  - Common
-  - 아이디어 기획
-  - 웹 디자인 및 Figma작업
+
+  - 웹 디자인 및 Figma작업 아이디어 기획
  - Basic
   - Idea Diagram작성
   - SystemArchitecture작성
