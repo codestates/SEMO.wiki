@@ -30,7 +30,7 @@ Contributions
 </details>
 
 <details>
-<summary>권익찬 (Baek-End)</summary>
+<summary>권익찬 (Front-End)</summary>
 <div markdown="1">       
 <img src="https://img.shields.io/badge/GitHub-ikchan0625-black?style=flat-square&logo=github&logoColor=white"/>
 
@@ -42,8 +42,8 @@ Stack
 
 Contributions
   - Common
-		-아이디어 기획 
- 		- 피그마/프로토타입/와이어프레임 디자인 작성
+    -아이디어 기획 
+    - 피그마/프로토타입/와이어프레임 디자인 작성
 
     - 유저 정보 페이지
         - 회원가입 기능 구현
