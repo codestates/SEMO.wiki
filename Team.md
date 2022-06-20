@@ -2,9 +2,8 @@
 
 권익찬 (Full-Stack)
 
-김범주 (Full-Stack)
 <details>
-<summary>{토글리스트의 title}</summary>
+<summary>{김범주 (Full-Stack)}</summary>
 <div markdown="1">       
   {김범주 (Full-Stack)}
 </div>
