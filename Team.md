@@ -103,4 +103,33 @@ Contributions
 </div>
 </details>
 
-제경모 (Full-Stack)
+
+<details>
+<summary>제경모 (Front-End)</summary>
+<div markdown="4">       
+<img src="https://img.shields.io/badge/GitHub-304HO-black?style=flat-square&logo=github&logoColor=white"/>
+
+Position
+ - Front-End
+
+Stack 
+ - React, Zustand, Styled-Component, Axios, Figma, react-hooks
+
+Contributions
+  - Common
+    - 아이디어 기획 
+    - 전체적인 앱 디자인 및 와이어프레임, 프로토타입 Figma작성
+    - 모바일 기준 반응형 웹 CSS작성
+    - ec2, s3 이용한 클라이언트 배포
+
+    - 로그인 모달
+    - 로그인 모달
+    - 로그인 모달
+    - 로그인 모달
+    - 로그인 모달
+    - 로그인 모달
+
+      
+
+</div>
+</details>
