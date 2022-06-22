@@ -7,7 +7,7 @@ Position
  - Front-End
 
 Stack 
- - HTML,ReactJS,ReactHooks,Styled-component,Axios
+ - HTML,ReactJS,ReactHooks,Styled-component,Axios,Zustand
 
 Contributions
 -Common
